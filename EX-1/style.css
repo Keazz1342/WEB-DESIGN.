@@ -1,0 +1,48 @@
+/* Styling only */
+body {
+  margin: 0;
+}
+
+.wrapper {
+  background-color: #333333;
+  color: #444;
+  padding: 20px;
+  height: 90vh;
+  display: grid;
+}
+
+.item {
+  background-color: #3092d7;
+  color: #fff;
+  border-radius: 10px;
+  border: 4px solid rgba(0, 0, 0, 0.8);
+  font-size: 3em;
+}
+    .a{
+      grid-column: span 3;
+    }
+
+    .b {
+      grid-row: span 2;
+    }
+
+    .c {
+      grid-column: 2;
+    }
+
+    .d {
+      grid-column: 3;
+    }
+
+    .e {
+      grid-column: 2 / span 2;
+    }
+
+    .f {
+      grid-column: span 3;
+    }
+
+/* Layouting only  (your work)*/
+
+ 
+ 
